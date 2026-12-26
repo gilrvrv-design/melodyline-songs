@@ -14,5 +14,9 @@ terms and are not covered by melodyline's licence.
   `final` and `over` (the test sets), `real` (other versions of known songs), `m101`,
   `more`, `lakh` (band songs), `cmu`, `bench` (POP909 and others), `clas`, `lied`, `luc`,
   `blind`, `fresh`.
+- `lists/`: the hand-made inputs of the training scripts: the art songs picked
+  (`lied-pick.txt`), where each popular song's melody is known from (`m101-src.json`), the
+  PDMX scores chosen (`pdmx*`), the second test set's pieces kept (`second-exam-ok*.txt`)
+  and the Hub duets as notes with the melody marked (`hub.npz`).
 
 How they were fetched, labelled and used is in melodyline's `training/README.md`.
