@@ -1,1 +1,18 @@
 # melodyline-songs
+
+The songs [melodyline](https://github.com/gilrvrv-design/melodyline) learned from and was
+measured on, kept here for a while so that its training can be repeated. The files are
+other people's work, gathered from the web and from public data sets; they keep their own
+terms and are not covered by melodyline's licence.
+
+- `labelled/`: every song learned from, as notes with the melody marked. One `.npz` a
+  file of the training data: `ids`, `kinds` and `bar` (beats in a bar) a song; `first`,
+  where each song's notes start; `notes`, each [start, duration, pitch, velocity, player]
+  in beats; `melody`, 1, 0 or -1 (not known) a note. `d14_*` are the real versions, `d10_*`
+  the many-part pieces, `d9_*` band songs.
+- `files/`: the MIDI and score files as they were fetched, a folder a source:
+  `final` and `over` (the test sets), `real` (other versions of known songs), `m101`,
+  `more`, `lakh` (band songs), `cmu`, `bench` (POP909 and others), `clas`, `lied`, `luc`,
+  `blind`, `fresh`.
+
+How they were fetched, labelled and used is in melodyline's `training/README.md`.
