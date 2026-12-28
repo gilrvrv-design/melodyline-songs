@@ -19,4 +19,17 @@ terms and are not covered by melodyline's licence.
   PDMX scores chosen (`pdmx*`), the second test set's pieces kept (`second-exam-ok*.txt`)
   and the Hub duets as notes with the melody marked (`hub.npz`).
 
+- `tests/`: the independent test sets, as lists and answers only. Their MIDI files are in
+  the [Lakh MIDI data set](https://colinraffel.com/projects/lmd/) (`lmd_full`), each named
+  by its MD5 sum, and are not copied here.
+  - `random/songs.csv`: 300 songs with a singer drawn at random, with the track and channel
+    that sing.
+  - `hymns/files.csv`: 130 files of 19 hymn tunes.
+  - `classical/files.csv`: 516 files in which a theme of the Musical Theme Dataset (Zalkow
+    et al. 2020, CC BY 4.0) was found; `classical/answers.json.gz`: for each file the theme
+    and the judged places (onsets in quarter notes, pitch classes, whether each was found).
+
+  **Please keep the test sets out of training and tuning.** The rules they were made by and
+  every system's scores on them are in melodyline's `benchmark/independent/`.
+
 How they were fetched, labelled and used is in melodyline's `training/README.md`.
